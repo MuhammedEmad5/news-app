@@ -21,7 +21,7 @@ Modern Flutter news app with clean architecture (data/domain/presentation), Prov
    flutter pub get
    ```
 3. Configure API Key (NewsAPI.org)
-   - Set key in `lib/core/constants/api_constants.dart` or pass with `--dart-define=NEWS_API_KEY=YOUR_KEY` and use `String.fromEnvironment`.
+   - Get a free key from NewsAPI.org and pass it at run time: `flutter run --dart-define=NEWS_API_KEY=YOUR_KEY`
 4. Generate app icon and splash (using external YAML)
    ```bash
    dart run flutter_launcher_icons
@@ -29,7 +29,7 @@ Modern Flutter news app with clean architecture (data/domain/presentation), Prov
    ```
 5. Run
    ```bash
-   flutter run
+   flutter run --dart-define=NEWS_API_KEY=YOUR_KEY
    ```
 
 ## Features

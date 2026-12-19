@@ -1,6 +1,9 @@
 class ApiConstants {
   static const String baseUrl = 'https://newsapi.org/v2';
-  static const String apiKey = '3eb661b40bbb4df1a7e00258e306aada';
+
+  /// Pass your NewsAPI.org key at build time:
+  /// flutter run --dart-define=NEWS_API_KEY=YOUR_KEY
+  static const String apiKey = String.fromEnvironment('NEWS_API_KEY');
 
   static const String topHeadlines = '/top-headlines';
 }
